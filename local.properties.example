@@ -1,0 +1,7 @@
+# Copy this file to local.properties before building.
+# local.properties is intentionally ignored by Git.
+sdk.dir=/path/to/Android/Sdk
+
+# Optional: an AMap Android key enables the AMap base map.
+# Without a key, the app uses its built-in Canvas track renderer.
+# amap.key=your_amap_android_key

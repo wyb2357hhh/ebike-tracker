@@ -1,0 +1,34 @@
+name: Feature request
+description: 提议新的骑行指标、分析能力或交互改进
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决的问题
+      description: 描述实际骑行或分析场景，而不只是功能名称
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议方案
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 考虑过的替代方案
+  - type: textarea
+    id: data
+    attributes:
+      label: 可验证方式
+      description: 说明如何用测试数据、阈值或界面行为验证该功能
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: 范围检查
+      options:
+        - label: 该建议不依赖自建云端账号或上传个人骑行数据
+          required: true
